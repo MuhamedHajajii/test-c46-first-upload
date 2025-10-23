@@ -1,1 +1,8 @@
 /* You can add global styles to this file, and also import other style files */
+
+.header-bg-home {
+  background-image: url('/blog/1.jpg');
+}
+.header-bg-about {
+  background-image: url('/blog/2.jpg');
+}

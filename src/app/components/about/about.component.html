@@ -1,0 +1,67 @@
+<!-- header -->
+<app-header-pages [pageTitle]="'About'" [bgImageClass]="'header-bg-about '" />
+
+<div class="fs-1 fst-italic fw-bold col-8 mx-auto h-100">
+  <div class="container">
+    <p>about works!</p>
+
+    <a href="#demo">Go To Demo</a>
+
+    <p>
+      Lorem ipsum dolor, sit amet consectetur adipisicing elit. Sapiente quasi iste sequi neque
+      corrupti non tenetur adipisci nam quas, ea praesentium ipsam commodi vero fugit accusamus
+      soluta enim sed doloribus nesciunt. Rem numquam pariatur aspernatur asperiores quae corporis
+      amet distinctio excepturi, expedita mollitia fugit libero a provident fugiat consequatur
+      voluptatum aut porro sequi aperiam temporibus quod ad maxime. Tempora, quam delectus aperiam
+      non reprehenderit voluptas explicabo veritatis distinctio obcaecati, nemo, dolorum tempore. ?
+      Illo dolorum obcaecati iusto magni ut ea explicabo exercitationem sint nemo nisi atque laborum
+      recusandae voluptas est nobis eum, sequi doloremque architecto aperiam nihil, praesentium
+      possimus temporibus corporis? Quasi tempora, nulla inventore minima quisquam odio, impedit
+      iusto fugiat amet sequi aut ullam officiis rem similique cupiditate. Rem dolore tenetur
+      praesentium nisi asperiores impedit facilis ducimus, maxime voluptate a dolores deserunt
+      tempore. Eius ducimus voluptates rem cumque debitis quasi iure perspiciatis, praesentium, ut
+      totam hic dolorem modi corrupti eaque officiis quia. Vero qui pariatur aperiam ipsum, ipsa
+      autem nihil ut quia est ipsam impedit blanditiis incidunt culpa consectetur quos recusandae
+      amet sed debitis, dicta perferendis repellendus eum dolorem! Eligendi, ab itaque. Quam quis,
+      tempore architecto dolore voluptate laborum repellendus, placeat, adipisci ipsum amet iusto
+      possimus fugiat assumenda! Veritatis iure totam, rerum, voluptatum libero facere, delectus
+      assumenda et unde aspernatur fugit exercitationem.
+    </p>
+
+    <hr />
+
+    <div class="row" id="demo">
+      <div class="col-md-4">
+        <ul>
+          <li>
+            <a
+              class="text-dark"
+              routerLinkActive="bg-danger"
+              [routerLinkActiveOptions]="{ exact: true }"
+              routerLink="/about"
+              >mobile</a
+            >
+          </li>
+          <li>
+            <a class="text-dark" routerLinkActive="bg-danger" routerLink="tablet">tablet</a>
+          </li>
+          <li>
+            <a class="text-dark" routerLinkActive="bg-danger" routerLink="laptop">laptop</a>
+          </li>
+          <li>
+            <a
+              class="text-dark"
+              routerLinkActive="bg-danger"
+              [routerLinkActiveOptions]="{ exact: true }"
+              routerLink=""
+              >Back To Home</a
+            >
+          </li>
+        </ul>
+      </div>
+      <div class="col-md-8">
+        <router-outlet />
+      </div>
+    </div>
+  </div>
+</div>
